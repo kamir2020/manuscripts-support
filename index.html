@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Official support centre for The Manuscripts Digital Collection. Find help with manuscript collections, digitized pages, translations, audio recordings and your account.">
+  <meta name="theme-color" content="#33271f">
+  <title>Support | The Manuscripts – Digital Collection</title>
+  <style>
+    :root {
+      --brown: #33271f;
+      --brown-2: #79583e;
+      --gold: #dfc092;
+      --ivory: #f7f4ef;
+      --white: #fff;
+      --text: #39332e;
+      --muted: #756e68;
+      --line: #e8e1d8;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background: var(--ivory);
+      line-height: 1.65;
+    }
+    a { color: var(--brown-2); }
+    .site-header {
+      background: var(--brown);
+      color: var(--white);
+      padding: 17px 22px;
+    }
+    .header-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+    .logo {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      background: var(--gold);
+      color: var(--brown);
+      font-size: 26px;
+      flex: 0 0 auto;
+    }
+    .brand-name { font-size: 19px; font-weight: 700; line-height: 1.25; }
+    .brand-subtitle { color: #d8cec4; font-size: 13px; }
+    .hero {
+      padding: 72px 20px 76px;
+      text-align: center;
+      color: var(--white);
+      background: linear-gradient(135deg, #33271f 0%, #79583e 100%);
+    }
+    .eyebrow {
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      margin: 12px 0 10px;
+      font-size: clamp(30px, 5vw, 43px);
+      line-height: 1.15;
+    }
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto;
+      color: #eee5dc;
+      font-size: 17px;
+    }
+    .container {
+      width: min(100% - 36px, 1000px);
+      margin: 42px auto 56px;
+    }
+    .section { margin-bottom: 42px; }
+    .section h2 {
+      color: var(--brown);
+      font-size: 25px;
+      line-height: 1.25;
+      margin: 0 0 13px;
+    }
+    .intro p { margin: 0; color: var(--muted); }
+    .help-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 17px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 22px;
+    }
+    .card-icon { font-size: 27px; margin-bottom: 8px; }
+    .card h3 { margin: 0 0 6px; color: var(--brown); font-size: 18px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .faq details {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      padding: 16px 19px;
+      margin: 0 0 11px;
+    }
+    .faq summary {
+      cursor: pointer;
+      color: var(--brown);
+      font-weight: 650;
+    }
+    .faq details p { margin: 10px 0 0; color: var(--muted); font-size: 14px; }
+    .contact {
+      padding: 30px 22px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      text-align: center;
+    }
+    .contact h2 { margin-bottom: 8px; }
+    .contact p { color: var(--muted); margin: 0 auto 18px; max-width: 620px; }
+    .button {
+      display: inline-block;
+      padding: 11px 24px;
+      border-radius: 7px;
+      background: var(--brown-2);
+      color: var(--white);
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .button:hover { background: var(--brown); }
+    .contact-note { margin-top: 12px !important; font-size: 12px; }
+    footer {
+      background: var(--brown);
+      color: #d8cec4;
+      text-align: center;
+      padding: 23px 16px;
+      font-size: 13px;
+    }
+    footer p { margin: 3px 0; }
+    @media (max-width: 640px) {
+      .hero { padding: 56px 20px 60px; }
+      .help-grid { grid-template-columns: 1fr; }
+      .container { margin-top: 30px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo" aria-hidden="true">📖</div>
+      <div>
+        <div class="brand-name">The Manuscripts</div>
+        <div class="brand-subtitle">Digital Collection</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">The Manuscripts · Support Centre</div>
+    <h1>How can we help you?</h1>
+    <p>Find help using The Manuscripts, explore digital collections and learn how to access manuscript pages, translations and audio resources.</p>
+  </section>
+
+  <main class="container">
+    <section class="section intro">
+      <h2>About The Manuscripts</h2>
+      <p>
+        The Manuscripts is a digital collection platform that supports the discovery,
+        access and preservation of historical manuscript resources. Users can explore
+        available collections, view digitized manuscript pages, read available
+        translations and access associated audio recordings.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Support and assistance</h2>
+      <div class="help-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📚</div>
+          <h3>Manuscript Library</h3>
+          <p>Learn how to browse available collections, view collection details and access digitized manuscript pages.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🔎</div>
+          <h3>Image Prediction</h3>
+          <p>Get help selecting and uploading a PNG or JPEG manuscript image and viewing the prediction results.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🌐</div>
+          <h3>Translations and Audio</h3>
+          <p>Find information about available translations and audio recordings associated with manuscript pages.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">👤</div>
+          <h3>Account and Login</h3>
+          <p>Get assistance with registration, signing in, account access and profile-related questions.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">💬</div>
+          <h3>Suggestions</h3>
+          <p>Learn how to submit suggested translations or audio recordings for consideration by the collection team.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📊</div>
+          <h3>Collection Information</h3>
+          <p>Explore collection statistics and information provided by the platform to support discovery and research.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section faq">
+      <h2>Frequently asked questions</h2>
+
+      <details>
+        <summary>What is The Manuscripts?</summary>
+        <p>The Manuscripts is a digital platform for exploring historical manuscript collections and related digital resources, including manuscript images, translations and audio where available.</p>
+      </details>
+
+      <details>
+        <summary>How do I browse manuscript collections?</summary>
+        <p>Open the Library section in the application and select an available collection to view its information and digitized pages.</p>
+      </details>
+
+      <details>
+        <summary>Can I view original manuscript pages?</summary>
+        <p>You can view digitized images of manuscript pages for collections and pages made available in the application.</p>
+      </details>
+
+      <details>
+        <summary>How do I use the image prediction feature?</summary>
+        <p>Open the Predict section, select a PNG or JPEG image of a manuscript, and submit it to view the available prediction results.</p>
+      </details>
+
+      <details>
+        <summary>Can I contribute a translation or audio recording?</summary>
+        <p>Yes. Use the Suggestions section to submit a suggested translation and/or an audio recording for a manuscript page. Submissions may be reviewed before they are included in the collection.</p>
+      </details>
+
+      <details>
+        <summary>What should I do if I cannot sign in?</summary>
+        <p>Check that your email address and password are entered correctly and that your internet connection is working. If the issue continues, contact the support team.</p>
+      </details>
+
+      <details>
+        <summary>How can I report an error or technical issue?</summary>
+        <p>Contact the support team using the email link below. Include a description of the problem, the steps that led to it and your device type. Do not send your password.</p>
+      </details>
+    </section>
+
+    <section class="contact">
+      <h2>Still need help?</h2>
+      <p>For questions, feedback or technical assistance, contact the support team by email.</p>
+
+      <!-- IMPORTANT: Replace micro.ocean.tech@gmail.com with your real support email address. -->
+      <a class="button" href="mailto:micro.ocean.tech@gmail.com?subject=The%20Manuscripts%20App%20Support">Contact Support</a>
+
+      <p class="contact-note">Contact us at micro.ocean.tech@gmail.com for support.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> The Manuscripts – Digital Collection. All rights reserved.</p>
+    <p>Preserving knowledge through digital collections.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
